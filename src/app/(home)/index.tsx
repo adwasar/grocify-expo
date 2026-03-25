@@ -7,7 +7,7 @@ export default function Page() {
   const { signOut } = useClerk();
 
   return (
-    <View style={styles.container}>
+    <View style={styles.container} className="bg-background">
       <Text style={styles.title}>Welcome!</Text>
       <Show when="signed-in">
         <Text>Hello {user?.emailAddresses[0].emailAddress}</Text>
