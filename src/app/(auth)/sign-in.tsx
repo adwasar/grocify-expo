@@ -1,7 +1,8 @@
 import { useAuth } from '@clerk/expo';
-import { AuthView } from '@clerk/expo/native';
 import { useRouter } from 'expo-router';
 import { useEffect } from 'react';
+import { Text } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 export default function SignInScreen() {
   const { isSignedIn } = useAuth();
@@ -13,5 +14,9 @@ export default function SignInScreen() {
     }
   }, [isSignedIn]);
 
-  return <AuthView mode="signInOrUp" />;
+  return (
+    <SafeAreaView className="flex-1 justify-center items-center bg-primary">
+      <Text>HEY EVERYONE</Text>
+    </SafeAreaView>
+  );
 }
